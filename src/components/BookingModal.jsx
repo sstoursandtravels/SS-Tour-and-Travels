@@ -44,7 +44,7 @@ const BookingModal = () => {
     const handleSubmit = (e) => {
         e.preventDefault();
         const message = constructMessage();
-        const url1 = `https://wa.me/919063986349?text=${encodeURIComponent(message)}`;
+        const url1 = `https://wa.me/919948058679?text=${encodeURIComponent(message)}`;
 
         // Open WhatsApp window
         window.open(url1, '_blank');

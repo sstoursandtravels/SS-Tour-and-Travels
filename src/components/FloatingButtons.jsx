@@ -7,12 +7,12 @@ const FloatingButtons = () => {
             {/* WhatsApp Buttons */}
             <div className="flex flex-col gap-3">
                 <a
-                    href="https://chat.whatsapp.com/KwSMmuU13Nm0YgNzczkiJW"
+                    href={`https://wa.me/919948058679?text=${encodeURIComponent("Hi SS Tours & Travels, I'd like to make an enquiry.")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-green-500 text-white p-3 md:p-4 rounded-full shadow-lg hover:bg-green-600 transition-all duration-300 transform hover:scale-110 flex items-center justify-center animate-bounce-slow"
-                    aria-label="Join WhatsApp Group"
-                    title="WhatsApp Enquiry Group"
+                    aria-label="Chat on WhatsApp"
+                    title="Chat on WhatsApp"
                 >
                     <FaWhatsapp size={24} />
                 </a>
