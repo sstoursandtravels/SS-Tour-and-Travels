@@ -89,12 +89,13 @@ const Contact = () => {
                 <FadeIn delay={0.4} direction="up">
                     <div className="mt-16 rounded-xl overflow-hidden shadow-lg h-80 bg-gray-200 relative">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.411082570775!2d78.448!3d17.398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzUzLjAiTiA3OMKwMjYnNTMuMCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3445.3176557450975!2d78.4464579!3d17.4021898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8a36bda2b8860a19%3A0x24613a155f57bbc1!2sSS%20TOURS%20AND%20TRAVELS!5e1!3m2!1sen!2sin!4v1798874514766!5m2!1sen!2sin"
                             width="100%"
                             height="100%"
                             style={{ border: 0 }}
                             allowFullScreen=""
                             loading="lazy"
+                            referrerPolicy="strict-origin-when-cross-origin"
                             title="Office Location"
                         ></iframe>
                     </div>

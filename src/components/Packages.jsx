@@ -61,7 +61,7 @@ const Packages = () => {
 
                                 <div className="mb-8">
                                     <p className="text-center text-gray-500 text-sm mb-2">Starts from</p>
-                                    <p className="text-center text-5xl font-bold text-primary">₹2400<span className="text-xl text-gray-400 font-normal">*</span></p>
+                                    <p className="text-center text-5xl font-bold text-primary">₹2600<span className="text-xl text-gray-400 font-normal">*</span></p>
                                 </div>
 
                                 <button
